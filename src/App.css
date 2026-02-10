@@ -12,6 +12,15 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
+h1{
+  text-align: center;
+  color:rgb(255, 91, 91)
+  
+}
+h2{
+  text-align: center;
+  color:rgb(53, 192, 15)
+}
 
 .App-header {
   background-color: #282c34;
